@@ -1,0 +1,68 @@
+import Link from "next/link"
+import { Sparkles } from "lucide-react"
+
+export function Footer() {
+  return (
+    <footer className="bg-card border-t border-border py-20 px-4 sm:px-6 lg:px-8">
+      <div className="max-w-7xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+          {/* Brand */}
+          <div className="col-span-1 md:col-span-2">
+            <div className="flex items-center gap-2 mb-4">
+              <Sparkles className="h-10 w-10 text-primary" />
+              <span className="text-4xl font-bold text-foreground">BeautyConnect</span>
+            </div>
+            <p className="text-muted-foreground text-xl text-pretty max-w-md">
+              Your premier destination for professional makeup services. Connecting you with talented artists for every
+              occasion and style.
+            </p>
+          </div>
+
+          {/* Quick Links */}
+          <div>
+            <h3 className="font-semibold text-foreground mb-4 text-xl">Quick Links</h3>
+            <ul className="space-y-3">
+              <li>
+                <Link href="/" className="text-muted-foreground hover:text-primary transition-colors text-lg">
+                  Home
+                </Link>
+              </li>
+              <li>
+                <Link href="/artists" className="text-muted-foreground hover:text-primary transition-colors text-lg">
+                  Categories
+                </Link>
+              </li>
+              <li>
+                <Link href="/about" className="text-muted-foreground hover:text-primary transition-colors text-lg">
+                  About
+                </Link>
+              </li>
+              <li>
+                <Link href="/contact" className="text-muted-foreground hover:text-primary transition-colors text-lg">
+                  Contact
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          {/* Contact Info */}
+          <div>
+            <h3 className="font-semibold text-foreground mb-4 text-xl">Contact</h3>
+            <ul className="space-y-3 text-muted-foreground text-lg">
+              <li>swatimam@beautyconnect.com</li>
+              <li>+91 8960377224</li>
+              <li>Kanpur, India</li>
+            </ul>
+          </div>
+        </div>
+
+        {/* Bottom Bar */}
+        <div className="border-t border-border mt-8 pt-8 text-center">
+          <p className="text-muted-foreground text-lg">
+            © 2026 BeautyConnect. All rights reserved. Built with passion for beauty.
+          </p>
+        </div>
+      </div>
+    </footer>
+  )
+}
